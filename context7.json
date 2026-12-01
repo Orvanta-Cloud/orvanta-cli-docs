@@ -5,6 +5,7 @@
   "branch": "main",
   "url": "https://context7.com/orvanta-cloud/orvanta-cli-docs",
   "previousVersions": [
+    "v7.3.0",
     "v7.2.0",
     "v7.1.0",
     "v7.0.0",
